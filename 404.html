@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#070a12">
+<title>404 · 迷失在星轨里</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/style.css">
+<style>
+  .not-found { display: grid; place-items: center; min-height: 100vh; padding: 100px 0; text-align: center; }
+  .not-found h1 { margin: 18px 0 20px; font-size: clamp(46px, 8vw, 100px); font-weight: 600; line-height: 1; letter-spacing: -0.06em; }
+  .not-found h1 em { color: var(--lime); font-family: var(--font-serif); font-style: italic; font-weight: 500; }
+  .not-found p { max-width: 42ch; margin: 0 auto 30px; color: var(--muted); font-size: 15px; line-height: 1.9; }
+  .not-found .eyebrow { justify-content: center; }
+</style>
+</head>
+<body>
+<canvas id="starfield" aria-hidden="true"></canvas>
+<main class="not-found">
+  <div class="container">
+    <p class="eyebrow"><span class="pulse-dot"></span>404 / LOST IN ORBIT</p>
+    <h1>这里没有<em>星星</em></h1>
+    <p>你访问的页面可能已经移动、改名，或者从未存在过。回到星屿，继续向前走吧。</p>
+    <a class="btn btn-primary" href="/">
+      返回首页
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+    </a>
+  </div>
+</main>
+<script src="/assets/js/config.js"></script>
+<script type="module" src="/assets/js/site.js"></script>
+</body>
+</html>
